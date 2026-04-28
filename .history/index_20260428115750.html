@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio ERP Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">RA</div>
+        <div>
+          <h1>Robinson Amianda</h1>
+          <p>Roba</p>
+        </div>
+      </div>
+
+      <nav class="menu" id="sidebarMenu"></nav>
+
+      <div class="sidebar-footer">
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+          <span class="material-icons">menu</span>
+        </button>
+        <div class="theme-switcher">
+          <span class="material-icons">dark_mode</span>
+          <label class="switch">
+            <input type="checkbox" id="themeToggle" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+            <span class="material-icons">menu</span>
+          </button>
+          <div>
+            <p class="breadcrumb" id="currentSectionLabel">Dashboard</p>
+            <h2>Welcome</h2>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="button button-secondary" id="editModeToggle">Edit Mode</button>
+          <button class="button button-primary" id="notifyBtn">Notify</button>
+        </div>
+      </header>
+
+      <section class="content-grid" id="mainContent"></section>
+    </main>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/build/index.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
